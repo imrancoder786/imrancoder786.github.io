@@ -14,12 +14,16 @@ window.PORTFOLIO_DATA = {
     lastUpdated: "2026",
     bio: [
       "I’m <strong>Imrankhan</strong>, an undergraduate in Computer Science at M.A.M School of Engineering (2023–2027), based in Thanjavur, India. I work on deep learning and want to become an AI researcher.",//My work combines practical deep learning with a focus on core AI research problems.
-      "My interests sit around <em>large language models</em>, <em>transformers</em>, <em>multimodal reasoning</em>, <em>self-supervised pre-training</em> (JEPA-style objectives), <em>vision models</em>, and <em>reinforcement learning</em>. I like projects where careful data handling and small-scale experiments still teach something concrete — e.g. training an EDSR super-resolution network on 300 telescope images, or reimplementing SVD from scratch to see the linear algebra fall out.",
+      "My interests sit around <em>large language models</em>, <em>transformers</em>, <em>multimodal reasoning</em>, <em>Joint Embedding Predictive Architecture (JEPA)</em>, <em>vision models</em> ,<em>World model</em>, and <em>reinforcement learning</em>. ",
       "I’m currently <span class=\"dotted-underline\">looking for research internships</span> for 2026. If you are working on any of these areas and think I could contribute, I’d love to hear from you."
     ]
   },
   
   selectedWork: [
+    {
+      year: "2026",
+      text: "Transformer architecture from scratch in PyTorch for English-to-Tamil machine translation."
+    },
     {
       year: "2026",
       text: "EDSR super-resolution on real HSC/HST telescope imagery (PSNR 23.58 → 35.65 dB)."
@@ -67,6 +71,20 @@ window.PORTFOLIO_DATA = {
   },
   
   projects: [
+    {
+      title: "Transformer Architecture from Scratch (English-to-Tamil Translation)",
+      stack: "Python · PyTorch · Seq2Seq · NLP · Transformers",
+      summary: "Built the complete Transformer architecture ('Attention Is All You Need') from scratch in pure PyTorch and trained it on English-to-Tamil sequence-to-sequence machine translation.",
+      bullets: [
+        "Implemented sinusoidal positional encodings, scaled multi-head self-attention, masked decoder attention, layer normalization, and residual connections.",
+        "Trained on 200,000 parallel sentence pairs with custom BPE tokenization, cross-entropy loss with label smoothing, and multi-GPU (dual NVIDIA T4) execution.",
+        "Generated interactive cross-attention maps for interpretability and analyzed decoder sequence generation dynamics."
+      ],
+      links: [
+        { label: "GitHub", href: "https://github.com/imrancoder786/ML_FROM_SCRATCH/tree/main/Transformer_from_scratch" },
+        { label: "Blog Post", href: "blog-post.html?post=transformer-from-scratch" }
+      ]
+    },
     {
       title: "Super-Resolution on Real Telescope Data",
       stack: "Python · PyTorch · EDSR · Computer Vision",
