@@ -1,84 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-    <link rel="icon" href="my_code_imge.png" type="image/png">
-    <link rel="canonical" href="https://imrancoder786.github.io/research.html">
-
-    <!-- Open Graph / LinkedIn / Facebook / WhatsApp -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Research | Imrankhan">
-    <meta property="og:description" content="AI and machine learning research by Imrankhan.">
-    <meta property="og:url" content="https://imrancoder786.github.io/research.html">
-    <meta property="og:image" content="https://imrancoder786.github.io/my_code_imge.png">
-
-    <!-- Twitter / X Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Research | Imrankhan">
-    <meta name="twitter:description" content="AI and machine learning research by Imrankhan.">
-    <meta name="twitter:image" content="https://imrancoder786.github.io/my_code_imge.png">
-</head>
-<body>
-    <div class="min-h-screen">
-        <div class="layout-wrapper">
-            <header></header>
-            
-            <main>
-                <h1 class="text-[26px] font-medium tracking-tight mb-6 pb-2 rule">Research</h1>
-                <p class="text-muted-foreground mb-8" id="research-intro">
-                    <!-- Intro will be dynamically inserted here -->
-                </p>
-
-                <div class="space-y-7" id="interests-list">
-                    <!-- Research interests will be dynamically inserted here -->
-                </div>
-
-                <section class="mt-14">
-                    <h2 class="font-serif text-lg mb-3 pb-1 rule">Currently reading</h2>
-                    <ul class="font-sans text-[15px] space-y-2 text-muted-foreground" id="reading-list">
-                        <!-- Reading list items will be dynamically inserted here -->
-                    </ul>
-                </section>
-            </main>
-            
-            <footer></footer>
-        </div>
-    </div>
-    
-    <script src="data.js"></script>
-    <script src="layout.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            const research = window.PORTFOLIO_DATA.research;
-            
-            // 1. Render Intro
-            document.getElementById("research-intro").textContent = research.intro;
-            
-            // 2. Render Interests
-            const interestsList = document.getElementById("interests-list");
-            research.interests.forEach(interest => {
-                const div = document.createElement("div");
-                div.innerHTML = `
-                    <h3 class="font-serif text-[19px] mb-1">${interest.title}</h3>
-                    <p>${interest.body}</p>
-                `;
-                interestsList.appendChild(div);
-            });
-
-            // 3. Render Reading List
-            const readingList = document.getElementById("reading-list");
-            research.readingList.forEach(book => {
-                const li = document.createElement("li");
-                li.innerHTML = book;
-                readingList.appendChild(li);
-            });
-        });
-    </script>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Research | Imran Khan
+  </title>
+  <meta content="Workshop paper, independent experiments and implementations by Imran Khan on LLM reasoning, model interpretability and continual learning." name="description"/>
+  <link href="https://imrancoder786.github.io/research.html" rel="canonical"/>
+  <meta content="website" property="og:type"/>
+  <meta content="Research | Imran Khan" property="og:title"/>
+  <meta content="Workshop paper, independent experiments and implementations by Imran Khan on LLM reasoning, model interpretability and continual learning." property="og:description"/>
+  <meta content="https://imrancoder786.github.io/research.html" property="og:url"/>
+  <meta content="https://imrancoder786.github.io/imrankhan.png" property="og:image"/>
+  <meta content="summary" name="twitter:card"/>
+  <link href="my_code_imge.png" rel="icon"/>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Crimson+Pro:ital,wght@0,500;0,600;1,500&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet"/>
+  <link href="styles.css" rel="stylesheet"/>
+  <script defer="" src="layout.js">
+  </script>
+ </head>
+ <body>
+  <div class="layout-wrapper">
+   <header>
+   </header>
+   <main class="portfolio research">
+    <h1>
+     Research
+    </h1>
+    <section class="section" id="workshop-paper">
+     <h2>
+      Workshop paper
+     </h2>
+     <article id="opsd">
+      <p class="details">
+       Imrankhan · Accepted poster · 7th Muslims in ML Workshop at NeurIPS 2026
+      </p>
+      <h3>
+       Better Thinkers, Worse Believers: Does Self-Distillation Reduce Chain-of-Thought Faithfulness?
+      </h3>
+      <p class="finding">
+       OPSD accuracy fell from
+       <strong>
+        92% on clean problems
+       </strong>
+       to
+       <strong>
+        46% with a misleading hint
+       </strong>
+       .
+      </p>
+      <p>
+       I evaluated Qwen3-1.7B on 998 paired math prompts to study how on-policy self-distillation (OPSD) changes sensitivity to hints. With misleading hints, the base model scored 70% and the supervised fine-tuned model scored 73%.
+      </p>
+      <div class="actions">
+       <a href="https://neurips.cc/virtual/2026/loc/sydney/166651">
+        NeurIPS poster listing
+       </a>
+      </div>
+     </article>
+    </section>
+    <section class="section" id="experiments">
+     <h2>
+      Independent research and reproductions
+     </h2>
+     <article id="cellgemma">
+      <p class="details">
+       Technical report · With the Qualia Autonomous Research System · December 2026
+      </p>
+      <h3>
+       From Language to Life: Mechanistic Interpretability of CellGemma
+      </h3>
+      <p>
+       Can a probe identify a gene’s pathway when that gene was held out of probe training? Across 4,160 genes, Hallmark pathway probes reached 0.835 AUROC at layer 0 and 0.621 at layer 29. Cell-type classification instead peaked at layer 29 (0.939 macro F1). These results come from a single-donor blood-cell dataset. Separate ablations measured how removing components changed model predictions.
+      </p>
+      <div class="actions">
+       <a href="https://github.com/imrancoder786/cellgemma-mechanistic-interpretability">
+        Code and report
+       </a>
+      </div>
+     </article>
+     <article id="gatesleep">
+      <p class="details">
+       Ongoing study · Continual learning
+      </p>
+      <h3>
+       GateSleep: Diagnosing Entity Binding Before Selective Memory Consolidation
+      </h3>
+      <p>
+       If a model learns two new facts about two people, can it recall which fact belongs to whom? I built a diagnostic that turns source episodes into verified question–answer pairs and tests recall on Qwen3-1.7B. The initial GPU diagnostic is complete. Comparing training methods for selective consolidation is the next experiment.
+      </p>
+     </article>
+     <article id="ftpo">
+      <p class="details">
+       Reproduction · Liquid AI AntiDoom
+      </p>
+      <h3>
+       Reducing repetition with final-token preference optimization
+      </h3>
+      <p>
+       I evaluated LFM2.5-1.2B-Base on 4,996 prompts, detected 476 repetition-loop triggers and extracted token-level preference pairs. After one epoch of LoRA tuning, the observed loop rate fell from 9.53% to 8.00%, a 1.53 percentage-point reduction.
+      </p>
+      <div class="actions">
+       <a href="https://github.com/imrancoder786/Anti_doom_loop">
+        Reproduction code
+       </a>
+      </div>
+     </article>
+    </section>
+    <section class="section" id="implementations">
+     <h2>
+      Selected implementations
+     </h2>
+     <article id="transformer">
+      <p class="details">
+       PyTorch · Machine translation
+      </p>
+      <h3>
+       English-to-Tamil Transformer from scratch
+      </h3>
+      <p>
+       I implemented the encoder, decoder, attention masks and positional encodings, then trained the model on 200,000 sentence pairs using two T4 GPUs. The interactive map shows which source tokens the decoder attends to as it translates.
+      </p>
+      <div class="actions">
+       <a href="https://github.com/imrancoder786/ML_FROM_SCRATCH/tree/main/Transformer_from_scratch">
+        Code
+       </a>
+       <a href="blog-post.html?post=transformer-from-scratch">
+        Walkthrough
+       </a>
+       <a href="posts/cross_attention_map.html">
+        Attention map
+       </a>
+      </div>
+     </article>
+     <article id="telescope">
+      <p class="details">
+       Computer vision · EDSR
+      </p>
+      <h3>
+       Super-resolution on telescope imagery
+      </h3>
+      <p>
+       I trained an EDSR network on HSC and HST telescope images. On the evaluation patches, it improved PSNR from 23.58 to 35.65 dB and SSIM from 0.3724 to 0.8853 over bicubic upsampling.
+      </p>
+      <div class="actions">
+       <a href="https://github.com/imrancoder786/DeepLense__test/tree/main/project_task/task_2">
+        Code
+       </a>
+      </div>
+     </article>
+    </section>
+   </main>
+   <footer>
+   </footer>
+  </div>
+ </body>
 </html>

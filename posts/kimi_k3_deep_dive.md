@@ -174,9 +174,13 @@ KDA replaces softmax attention with a **linear-attention recurrence** that maint
 
 **The core recurrence:**
 
-$$S_t = \left(I - \beta_t \cdot k_t k_t^\top\right) \cdot \text{Diag}(\alpha_t) \cdot S_{t-1} + \beta_t \cdot k_t v_t^\top$$
+$$
+S_t = \left(I - \beta_t \cdot k_t k_t^\top\right) \cdot \text{Diag}(\alpha_t) \cdot S_{t-1} + \beta_t \cdot k_t v_t^\top
+$$
 
-$$\tilde{o}_t = S_t^\top \cdot q_t$$
+$$
+\tilde{o}_t = S_t^\top \cdot q_t
+$$
 
 Reading this equation right to left:
 
@@ -192,9 +196,13 @@ Reading this equation right to left:
 
 The query, key, and value projections use a **short convolution** for local context and **L2-normalisation** for stability:
 
-$$q_t^h, k_t^h = \text{L2Norm}\left(\text{Swish}\left(\text{ShortConv}\left(W_{q/k}^h \cdot x_t\right)\right)\right)$$
+$$
+q_t^h, k_t^h = \text{L2Norm}\left(\text{Swish}\left(\text{ShortConv}\left(W_{q/k}^h \cdot x_t\right)\right)\right)
+$$
 
-$$\beta_t^h = \text{Sigmoid}\left(W_\beta^h \cdot x_t\right)$$
+$$
+\beta_t^h = \text{Sigmoid}\left(W_\beta^h \cdot x_t\right)
+$$
 
 The **ShortConv** (kernel size 4, per the released config) lets each position peek at its immediate neighbours before the recurrence sees it — cheap local context that the linear state doesn't have to store. **L2-normalising q and k** bounds the delta-rule projection, critical for stability.
 
@@ -206,9 +214,13 @@ In the chunkwise-parallel implementation, recurrences are processed in chunks (G
 
 **K3's fix** — an elegant bounded sigmoid:
 
-$$g_t^h = g_{\min} \cdot \text{Sigmoid}\left(e^{A_h} \cdot z_t^h\right) \in (g_{\min}, 0)$$
+$$
+g_t^h = g_{\min} \cdot \text{Sigmoid}\left(e^{A_h} \cdot z_t^h\right) \in (g_{\min}, 0)
+$$
 
-$$\alpha_t^h = \exp(g_t^h)$$
+$$
+\alpha_t^h = \exp(g_t^h)
+$$
 
 With **$g_{\min} = -5$** (fixed) and $A_h$ learnable per head (initialised to 0):
 - Every retention factor is at least $e^{-5} \approx 0.0067$
@@ -225,7 +237,9 @@ With **$g_{\min} = -5$** (fixed) and $A_h$ learnable per head (initialised to 0)
 
 The output for each chunk splits into inter-chunk (state from previous chunks) and intra-chunk (local interactions) terms:
 
-$$O_{[t]} = \underbrace{\left(\Gamma_{[t]}^{1 \to C} \odot Q_{[t]}\right) S_{[t]}}_{\text{inter-chunk}} + \underbrace{A_{[t]} \tilde{V}_{[t]}}_{\text{intra-chunk}}$$
+$$
+O_{[t]} = \underbrace{\left(\Gamma_{[t]}^{1 \to C} \odot Q_{[t]}\right) S_{[t]}}_{\text{inter-chunk}} + \underbrace{A_{[t]} \tilde{V}_{[t]}}_{\text{intra-chunk}}
+$$
 
 Only the first term is serial; the second is a dense matmul — making it GPU-friendly.
 
@@ -266,7 +280,9 @@ Prototype results from Kimi Linear (the 48B precursor) showed:
 
 Every transformer since 2017 has moved information through depth the same way:
 
-$$h_l = h_{l-1} + f_l(h_{l-1})$$
+$$
+h_l = h_{l-1} + f_l(h_{l-1})
+$$
 
 A **single running sum.** The paper's observation is razor-sharp: *this is exactly the bottleneck that recurrence had over time, and which attention was invented to fix.* By the time you're deep in the network, early layers have been diluted to almost nothing, and layer 80 has **no way to say "I specifically want what layer 14 computed."**
 
@@ -275,13 +291,19 @@ A **single running sum.** The paper's observation is razor-sharp: *this is exact
 
 AttnRes applies the Transformer's own medicine to depth. Each layer $l$ carries a **learnable pseudo-query** $w_l$ — a parameter vector not derived from the input. Keys and values are the outputs of all preceding layers plus the token embedding:
 
-$$\alpha_{i \to l} = \frac{\phi(q_l, k_i)}{\sum_{j=0}^{l-1} \phi(q_l, k_j)}$$
+$$
+\alpha_{i \to l} = \frac{\phi(q_l, k_i)}{\sum_{j=0}^{l-1} \phi(q_l, k_j)}
+$$
 
-$$h_l = \sum_{i=0}^{l-1} \alpha_{i \to l} \cdot v_i$$
+$$
+h_l = \sum_{i=0}^{l-1} \alpha_{i \to l} \cdot v_i
+$$
 
 where the attention kernel uses **RMSNorm** — which is load-bearing:
 
-$$\phi(q, k) = \exp\left(q^\top \text{RMSNorm}(k)\right)$$
+$$
+\phi(q, k) = \exp\left(q^\top \text{RMSNorm}(k)\right)
+$$
 
 Without RMSNorm, layers that produce large-magnitude outputs would dominate attention weights **purely by scale** rather than by relevance.
 
@@ -305,7 +327,9 @@ n_blocks = math.ceil(n_layers / block_size)  # 8 blocks (last one is short)
 
 The value matrix construction:
 
-$$V = \begin{cases} [b_0, \ldots, b_{n-1}]^\top & \text{if } i = 1 \text{ (first layer of block)} \\ [b_0, \ldots, b_{n-1}, b_n^{i-1}]^\top & \text{if } i \geq 2 \end{cases}$$
+$$
+V = \begin{cases} [b_0, \ldots, b_{n-1}]^\top & \text{if } i = 1 \text{ (first layer of block)} \\ [b_0, \ldots, b_{n-1}, b_n^{i-1}]^\top & \text{if } i \geq 2 \end{cases}
+$$
 
 The first layer of each block attends only over previous **block summaries**. Subsequent layers additionally see the running partial sum from within their own block. This lets the inter-block result be merged with the intra-block partial via **online softmax** — the same trick FlashAttention uses.
 
@@ -329,9 +353,13 @@ Every token **physically travels between GPUs** to reach the 16 experts chosen f
 
 LatentMoE separates two things that are usually conflated: the model's width (7,168) and the width the routed experts work in (3,584 — exactly **half**):
 
-$$u = \sum_{i \in T_k(x)} p_i \cdot E_i^{\text{routed}}\left(W_\downarrow \cdot x\right)$$
+$$
+u = \sum_{i \in T_k(x)} p_i \cdot E_i^{\text{routed}}\left(W_\downarrow \cdot x\right)
+$$
 
-$$y = \sum_{j=1}^{N_s} E_j^{\text{shared}}(x) + W_\uparrow \cdot \text{RMSNorm}(u)$$
+$$
+y = \sum_{j=1}^{N_s} E_j^{\text{shared}}(x) + W_\uparrow \cdot \text{RMSNorm}(u)
+$$
 
 **Two paths, summed:**
 1. **Shared path** ($N_s = 2$ experts, always fire): Full-width $d = 7168$, for transformations everything needs.
@@ -382,9 +410,13 @@ With 896 experts per layer, load balancing stops being a nuisance and becomes a 
 
 K3 uses auxiliary-loss-free routing: an expert-specific bias $b_j$ is added to the router score *for selection only* and left out of mixture weights so it never distorts the gradient:
 
-$$T_i = \text{argtopk}(s_i + b)$$
+$$
+T_i = \text{argtopk}(s_i + b)
+$$
 
-$$p_{i,j} = \frac{s_{i,j}}{\sum_{r \in T_i} s_{i,r}}$$
+$$
+p_{i,j} = \frac{s_{i,j}}{\sum_{r \in T_i} s_{i,r}}
+$$
 
 The old DeepSeek-V3 update nudges this bias by a fixed step: $b_j^{(t+1)} = b_j^{(t)} + \gamma \cdot \text{sign}(\ldots)$. That $\gamma$ is a nasty hyperparameter — too small and it never catches up, too large and loads oscillate.
 
@@ -396,9 +428,13 @@ The old DeepSeek-V3 update nudges this bias by a fixed step: $b_j^{(t+1)} = b_j^
 
 **Quantile Balancing** throws out the step size entirely:
 
-$$\hat{b}_j^{(t+1)} \leftarrow -\text{quantile}_{1-k/n}\left(s_{:,j} - \alpha^{(t)}\right)$$
+$$
+\hat{b}_j^{(t+1)} \leftarrow -\text{quantile}_{1-k/n}\left(s_{:,j} - \alpha^{(t)}\right)
+$$
 
-$$b^{(t+1)} \leftarrow \hat{b}^{(t+1)} - \text{mean}\left(\hat{b}^{(t+1)}\right) \cdot \mathbf{1}$$
+$$
+b^{(t+1)} \leftarrow \hat{b}^{(t+1)} - \text{mean}\left(\hat{b}^{(t+1)}\right) \cdot \mathbf{1}
+$$
 
 **How it works:**
 1. Routing runs **Top-(k+1)** instead of Top-k. The (k+1)-th entry gives the **cutoff** $\alpha_i$ — the score an expert must beat to make a token's shortlist.
@@ -418,11 +454,15 @@ The appendix derives QB from the **dual of a maximum-score balanced assignment L
 
 SwiGLU multiplies two **unbounded** quantities — if two large values line up, the outlier in MXFP4 precision becomes an **overflow**. SiTU-GLU (Sigmoid Tanh Unit GLU) smoothly caps both branches:
 
-$$\text{SiTU-GLU}(x) = \left[\beta_1 \tanh\left(\frac{W_g x}{\beta_1}\right) \odot \text{Sigmoid}(W_g x)\right] \odot \left[\beta_2 \tanh\left(\frac{W_u x}{\beta_2}\right)\right]$$
+$$
+\text{SiTU-GLU}(x) = \left[\beta_1 \tanh\left(\frac{W_g x}{\beta_1}\right) \odot \text{Sigmoid}(W_g x)\right] \odot \left[\beta_2 \tanh\left(\frac{W_u x}{\beta_2}\right)\right]
+$$
 
 With $\beta_1 = 4$ and $\beta_2 = 25$ (confirmed in the released config):
 
-$$\|\text{SiTU-GLU}(x)\|_\infty \leq \beta_1 \cdot \beta_2 = 100$$
+$$
+\|\text{SiTU-GLU}(x)\|_\infty \leq \beta_1 \cdot \beta_2 = 100
+$$
 
 **Why it works near zero:** Because $\beta \tanh(z/\beta) = z + O(z^3/\beta^2)$, SiTU-GLU matches SwiGLU **to first order** near the origin. Identical behaviour where activations normally live; diverges only in the tail where SwiGLU would have exploded.
 
@@ -550,7 +590,9 @@ Four text domains plus a large vision corpus:
 
 The context curriculum has four stages, deliberately back-loaded:
 
-$$\text{8K} \xrightarrow{\text{pre-training}} \text{64K} \xrightarrow{\text{cooldown}} \text{256K} \xrightarrow{\text{cooldown}} \text{1M}$$
+$$
+\text{8K} \xrightarrow{\text{pre-training}} \text{64K} \xrightarrow{\text{cooldown}} \text{256K} \xrightarrow{\text{cooldown}} \text{1M}
+$$
 
 Two things make this work:
 
@@ -591,7 +633,9 @@ Nine separate RL experts trained independently:
 
 **Reasoning-effort control** uses a reward penalty, not a token cap:
 
-$$r(y | x) = \begin{cases} -1 & \text{if } T(y) > \tau \cdot b_0(x) \\ r_{\text{task}}(y | x) & \text{otherwise} \end{cases}$$
+$$
+r(y | x) = \begin{cases} -1 & \text{if } T(y) > \tau \cdot b_0(x) \\ r_{\text{task}}(y | x) & \text{otherwise} \end{cases}
+$$
 
 Each problem $x$ gets an initial token budget $b_0(x)$ from the cold-start model. $\tau$ is annealed down across a curriculum to produce low- and high-effort experts.
 
@@ -599,7 +643,9 @@ Each problem $x$ gets an initial token budget $b_0(x)$ from the cold-start model
 
 Nine experts are not shippable. MOPD folds them into one model using a **dense per-token reward**:
 
-$$r_{\text{opd}}^d(y_t | e, x, y_{<t}) = \text{clip}\left(\text{sg}\left[\log \frac{\pi_{\text{teacher}}^{(d,e)}(y_t | x, y_{<t})}{\pi_\theta(y_t | e, x, y_{<t})}\right], -R_{\max}, R_{\max}\right)$$
+$$
+r_{\text{opd}}^d(y_t | e, x, y_{<t}) = \text{clip}\left(\text{sg}\left[\log \frac{\pi_{\text{teacher}}^{(d,e)}(y_t | x, y_{<t})}{\pi_\theta(y_t | e, x, y_{<t})}\right], -R_{\max}, R_{\max}\right)
+$$
 
 The reward on each token is the **log-ratio of teacher to student probability**, stop-gradiented and clipped. Big gap = strong positive signal. Because it's a dense per-token reward plugging into the existing RL framework, it inherits partial rollouts for free.
 
@@ -655,7 +701,9 @@ K3's solution: each rank computes two things locally:
     <img src="posts/images/kda_par.png" alt="KDA Context Parallelism Matrix Composition" width="700">
 </div>
 
-$$S_{[i+1]}^t = \tilde{S}_{[i+1]}^t + M_{[i+1]}^{t \leftarrow 1} \cdot S_{[i]}^{T_i}$$
+$$
+S_{[i+1]}^t = \tilde{S}_{[i+1]}^t + M_{[i+1]}^{t \leftarrow 1} \cdot S_{[i]}^{T_i}
+$$
 
 These compose **associatively** — one fixed-size all-gather + prefix scan reconstructs every rank's exact incoming state, with linear compute scaling.
 

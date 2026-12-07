@@ -94,12 +94,16 @@ As the embedding dimension $d_{\text{model}}$ increases, the variance of the emb
 
 Since self-attention processes all tokens simultaneously without recurrence, the model has no inherent notion of word order. We inject positional information using fixed sinusoidal functions of varying frequencies:
 
-$$\text{PE}_{(pos, 2i)} = \sin\left(\frac{pos}{10000^{2i/d_{\text{model}}}}\right)$$
+$$
+\text{PE}_{(pos, 2i)} = \sin\left(\frac{pos}{10000^{2i/d_{\text{model}}}}\right)
+$$
 
-$$\text{PE}_{(pos, 2i+1)} = \cos\left(\frac{pos}{10000^{2i/d_{\text{model}}}}\right)$$
+$$
+\text{PE}_{(pos, 2i+1)} = \cos\left(\frac{pos}{10000^{2i/d_{\text{model}}}}\right)
+$$
 
 Where:
-- $pos$ is the token position in the sequence ($0 \le pos < \text{seq\\_len}$).
+- $pos$ is the token position in the sequence ($0 \le pos < \text{seq\_len}$).
 - $i$ is the dimension index ($0 \le i < d_{\text{model}}/2$).
 
 **How are position embeddings calculated?**
@@ -175,7 +179,9 @@ Self-Attention allows the network to relate every word in a sequence to every ot
 
 Given Queries $Q$, Keys $K$, and Values $V$:
 
-$$\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
+$$
+\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
+$$
 
 <div align="center">
     <img src="posts/images/self_soft.png" alt="positional embedding" width="600">
@@ -370,7 +376,9 @@ The network will learn to tune beta and gamma to introduce fluctuations when nec
 
 Unlike Batch Normalization (which normalizes across the batch dimension), **Layer Normalization** standardizes features across the hidden dimension $d_{\text{model}}$ independently for each token:
 
-$$\text{LN}(x) = \frac{x - \mu}{\sqrt{\sigma^2 + \epsilon}} \odot \gamma + \beta$$
+$$
+\text{LN}(x) = \frac{x - \mu}{\sqrt{\sigma^2 + \epsilon}} \odot \gamma + \beta
+$$
 
 
 ```python
@@ -407,7 +415,9 @@ It is a simple, fully connected feed-forward network that is applied to each pos
 
 Each Transformer block contains a position-wise two-layer Feed-Forward network with a ReLU activation in between:
 
-$$\text{FFN}(x) = \max(0, x W_1 + b_1) W_2 + b_2$$
+$$
+\text{FFN}(x) = \max(0, x W_1 + b_1) W_2 + b_2
+$$
 
 ```python
 class FeedforwardBlock(nn.Module):
@@ -431,7 +441,9 @@ class FeedforwardBlock(nn.Module):
 
 This allows the model to bypass certain layers by adding the input of a layer directly to its output.
 
-$$ output = \text{f}(X) + X $$
+$$
+output = \text{f}(X) + X
+$$
 
 This is known as a skip connection or residual connection and helps in addressing the vanishing gradient problem, facilitating better gradient flow through the network.
 
@@ -499,7 +511,9 @@ Let’s assume that our model knows 10,000 unique English words (our model’s �
 
 This is achieved using a standard fully connected linear layer, sometimes called a projection layer. Mathematically, if $x_{out} \in \mathbb{R}^{d_{model}}$ is the output vector from the top decoder layer for a specific position, and the vocabulary size is $V$, the linear layer performs:
 
-$$logits = W_{proj} x_{out} + b_{proj}$$
+$$
+logits = W_{proj} x_{out} + b_{proj}
+$$
 
 
 ### softmax:
@@ -507,7 +521,9 @@ $$logits = W_{proj} x_{out} + b_{proj}$$
 
 The softmax layer then turns those scores into probabilities (all positive, all add up to 1.0). The cell with the highest probability is chosen, and the word associated with it is produced as the output for this time step.
 
-$$P_i = \text{Softmax}(z)_i = \frac{e^{z_i}}{\sum_{j=1}^{V} e^{z_j}}$$
+$$
+P_i = \text{Softmax}(z)_i = \frac{e^{z_i}}{\sum_{j=1}^{V} e^{z_j}}
+$$
 
 
 ```python
@@ -637,7 +653,13 @@ self.pad_token = torch.tensor([tokenizer_src.token_to_id('[PAD]')], dtype = torc
 </div>
 
 ## Loss function:
-We use **Cross-Entropy Loss** to train the model by comparing the predicted probability distribution over tokens with the true target tokens. It works by penalizing the model when it assigns low probability to the correct token, encouraging it to increase confidence in the right predictions. $$( L = -\sum_i y_i \log(p_i) ), where ( y_i )$$ 
+We use **Cross-Entropy Loss** to train the model by comparing the predicted probability distribution over tokens with the true target tokens. It works by penalizing the model when it assigns low probability to the correct token, encouraging it to increase confidence in the right predictions.
+
+$$
+L = -\sum_i y_i \log(p_i)
+$$
+
+Here $y_i$ is the target distribution and $p_i$ is the predicted probability for token $i$.
 
  The `ignore_index` option excludes `[PAD]` tokens from the loss calculation, while `label_smoothing=0.1` reduces overconfidence and helps the model generalize better.
 

@@ -3,43 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog Post | Imrankhan</title>
-    <meta name="description" content="Technical AI research and deep learning blog post by Imrankhan.">
-    <meta name="keywords" content="Machine Learning, Deep Learning, PyTorch, AI Research, Imrankhan">
+    <title>Blog Post | Imran Khan</title>
+    <meta name="description" content="Technical AI research and deep learning blog post by Imran Khan.">
+    <meta name="keywords" content="Machine Learning, Deep Learning, PyTorch, AI Research, Imran Khan">
     <link rel="canonical" href="https://imrancoder786.github.io/blog-post.html">
     
     <!-- Open Graph & Social Media SEO -->
-    <meta property="og:title" content="Blog Post | Imrankhan">
-    <meta property="og:description" content="Technical AI research and deep learning blog post by Imrankhan.">
+    <meta property="og:title" content="Blog Post | Imran Khan">
+    <meta property="og:description" content="Technical AI research and deep learning blog post by Imran Khan.">
     <meta property="og:url" content="https://imrancoder786.github.io/blog-post.html">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://imrancoder786.github.io/my_code_imge.png">
     
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Blog Post | Imrankhan">
-    <meta name="twitter:description" content="Technical AI research and deep learning blog post by Imrankhan.">
+    <meta name="twitter:title" content="Blog Post | Imran Khan">
+    <meta name="twitter:description" content="Technical AI research and deep learning blog post by Imran Khan.">
     <meta name="twitter:image" content="https://imrancoder786.github.io/my_code_imge.png">
 
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Crimson+Pro:ital,wght@0,500;0,600;1,500&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
     <link rel="icon" href="my_code_imge.png" type="image/png">
     
     <!-- KaTeX Math CSS & JS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+    <link rel="stylesheet" href="vendor/katex/katex.min.css">
+    <script src="vendor/katex/katex.min.js"></script>
+    <script src="vendor/katex/auto-render.min.js"></script>
     
     <!-- VS Code Dark Code Highlighting CSS & JS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/vs2015.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js"></script>
-
-    <!-- Marked JS & Extensions -->
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked-katex-extension/lib/index.umd.js"></script>
 
     <!-- Mermaid JS -->
     <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
@@ -80,36 +76,12 @@
     </div>
     
     <script src="data.js"></script>
+    <script src="posts/rendered.js"></script>
     <script src="layout.js"></script>
     <script>
         document.addEventListener("DOMContentLoaded", async () => {
             const posts = window.PORTFOLIO_DATA.posts;
             const contentContainer = document.getElementById("post-content");
-            
-            // Register Marked Extensions
-            if (typeof marked !== "undefined" && typeof markedKatex !== "undefined") {
-                marked.use(markedKatex({ throwOnError: false }));
-            }
-
-            // Custom heading renderer: generates id attributes for TOC anchor links
-            if (typeof marked !== "undefined") {
-                const renderer = new marked.Renderer();
-                renderer.heading = function(data) {
-                    // data can be { text, depth, raw } in newer marked versions
-                    const text = typeof data === 'object' ? data.text : data;
-                    const depth = typeof data === 'object' ? data.depth : arguments[1];
-                    // Strip HTML tags for the slug, then create GitHub-style anchor ID
-                    const rawText = text.replace(/<[^>]*>/g, '');
-                    const slug = rawText
-                        .toLowerCase()
-                        .replace(/[^\w\s-]/g, '')   // remove special chars except hyphens
-                        .replace(/\s+/g, '-')        // spaces to hyphens
-                        .replace(/-+/g, '-')         // collapse multiple hyphens
-                        .replace(/^-|-$/g, '');      // trim leading/trailing hyphens
-                    return `<h${depth} id="${slug}">${text}</h${depth}>`;
-                };
-                marked.use({ renderer });
-            }
             
             // Extract post query param
             const urlParams = new URLSearchParams(window.location.search);
@@ -122,7 +94,7 @@
                 contentContainer.innerHTML = `
                     <h1 class="text-[26px] font-medium tracking-tight mb-6 pb-2 rule">Post not found</h1>
                     <p class="text-muted-foreground">
-                        <a href="blog.html">Back to the blog</a>.
+                        <a href="blog.html">Back to Writing</a>.
                     </p>
                 `;
                 return;
@@ -133,7 +105,7 @@
             document.title = pageTitle;
 
             const canonicalUrl = `https://imrancoder786.github.io/blog-post.html?post=${encodeURIComponent(slug)}`;
-            const metaDesc = post.summary || `Technical blog post on ${post.title} by Imrankhan`;
+            const metaDesc = post.summary || `Technical blog post on ${post.title} by Imran Khan`;
 
             const setMeta = (selector, attr, value) => {
                 let el = document.querySelector(selector);
@@ -171,21 +143,8 @@
             }
             schemaScript.textContent = JSON.stringify(schemaData);
 
-            let articleHtml = "";
-
-            if (post.file) {
-                const filePath = post.file.replace(/\\/g, '/');
-                try {
-                    const response = await fetch(filePath);
-                    if (!response.ok) throw new Error("Could not load post file");
-                    const markdownText = await response.text();
-                    articleHtml = typeof marked !== "undefined" ? marked.parse(markdownText) : markdownText;
-                } catch (err) {
-                    articleHtml = `<p class="text-muted-foreground">Error loading article content from ${filePath}.</p>`;
-                }
-            } else if (post.body) {
-                articleHtml = typeof marked !== "undefined" ? marked.parse(post.body) : post.body.replace(/\n\n+/g, '</p><p>');
-            }
+            // Use one Markdown rendering path so formula delimiters stay consistent.
+            const articleHtml = window.PORTFOLIO_ARTICLES[post.slug];
 
             contentContainer.innerHTML = `
                 <div class="font-sans text-[12px] text-muted-foreground uppercase tracking-wide mb-2">
@@ -198,9 +157,20 @@
                     ${articleHtml}
                 </article>
                 <div class="mt-12 font-sans text-[14px]">
-                    <a href="blog.html">← All posts</a>
+                    <a href="blog.html">← All writing</a>
                 </div>
             `;
+
+            const headingIds = new Set();
+            contentContainer.querySelectorAll(".markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4").forEach(heading => {
+                const base = heading.id || heading.textContent.trim().toLowerCase()
+                    .replace(/[^\w\s-]/g, "").replace(/\s+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "") || "section";
+                let id = base;
+                let suffix = 2;
+                while (headingIds.has(id)) id = base + "-" + suffix++;
+                heading.id = id;
+                headingIds.add(id);
+            });
 
             // 1. VS Code Syntax Highlighting
             if (typeof hljs !== "undefined") {

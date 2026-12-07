@@ -1,81 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-    <link rel="icon" href="my_code_imge.png" type="image/png">
-    <link rel="canonical" href="https://imrancoder786.github.io/blog.html">
-
-    <!-- Open Graph / LinkedIn / Facebook / WhatsApp -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Blog | Imrankhan">
-    <meta property="og:description" content="Blog and articles by Imrankhan.">
-    <meta property="og:url" content="https://imrancoder786.github.io/blog.html">
-    <meta property="og:image" content="https://imrancoder786.github.io/my_code_imge.png">
-
-    <!-- Twitter / X Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Blog | Imrankhan">
-    <meta name="twitter:description" content="Blog and articles by Imrankhan.">
-    <meta name="twitter:image" content="https://imrancoder786.github.io/my_code_imge.png">
-</head>
-<body>
-    <div class="min-h-screen">
-        <div class="layout-wrapper">
-            <header></header>
-            
-            <main>
-                <h1 class="text-[26px] font-medium tracking-tight mb-6 pb-2 rule">Blog</h1>
-                <div id="blog-container">
-                    <!-- Blog posts will be dynamically inserted here -->
-                </div>
-            </main>
-            
-            <footer></footer>
-        </div>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Writing | Imran Khan
+  </title>
+  <meta content="Technical articles by Imran Khan on Transformer implementations and language model architectures." name="description"/>
+  <link href="https://imrancoder786.github.io/blog.html" rel="canonical"/>
+  <meta content="website" property="og:type"/>
+  <meta content="Writing | Imran Khan" property="og:title"/>
+  <meta content="Technical articles by Imran Khan on Transformer implementations and language model architectures." property="og:description"/>
+  <meta content="https://imrancoder786.github.io/blog.html" property="og:url"/>
+  <meta content="https://imrancoder786.github.io/imrankhan.png" property="og:image"/>
+  <meta content="summary" name="twitter:card"/>
+  <link href="my_code_imge.png" rel="icon"/>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Crimson+Pro:ital,wght@0,500;0,600;1,500&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet"/>
+  <link href="styles.css" rel="stylesheet"/>
+  <script defer="" src="layout.js">
+  </script>
+ </head>
+ <body>
+  <div class="layout-wrapper">
+   <header>
+   </header>
+   <main class="portfolio writing">
+    <h1>
+     Writing
+    </h1>
+    <div class="writing-list">
+     <article>
+      <p class="details">
+       2026-07-20
+      </p>
+      <h2>
+       <a href="blog-post.html?post=transformer-from-scratch">
+        Transformer from scratch for English-to-Tamil translation
+       </a>
+      </h2>
+      <p>
+       A PyTorch walkthrough from attention masks and positional encodings to decoding a Tamil sentence.
+      </p>
+     </article>
+     <article>
+      <p class="details">
+       2026-07-30
+      </p>
+      <h2>
+       <a href="blog-post.html?post=kimi-k3-deep-dive">
+        Kimi K3: Architecture and training
+       </a>
+      </h2>
+      <p>
+       Technical blog on the model’s attention layers, mixture-of-experts architecture and training procedure.
+      </p>
+     </article>
     </div>
-    
-    <script src="data.js"></script>
-    <script src="layout.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            const posts = window.PORTFOLIO_DATA.posts;
-            const container = document.getElementById("blog-container");
-            
-            if (!posts || posts.length === 0) {
-                container.innerHTML = `
-                    <p class="text-muted-foreground">
-                        No posts yet. Notes on papers I’m reading and experiments I’m running
-                        will land here.
-                    </p>
-                `;
-                return;
-            }
-
-            const ul = document.createElement("ul");
-            ul.className = "space-y-6";
-
-            posts.forEach(p => {
-                const li = document.createElement("li");
-                
-                li.innerHTML = `
-                    <div class="font-sans text-[12px] text-muted-foreground uppercase tracking-wide">
-                        ${p.date}
-                    </div>
-                    <a href="blog-post.html?post=${p.slug}" class="font-serif text-[19px] logo hover:!underline" style="font-size: 19px; display: inline-block; margin-top: 2px;">
-                        ${p.title}
-                    </a>
-                    <p class="text-[15.5px] text-muted-foreground mt-1">${p.summary}</p>
-                `;
-                ul.appendChild(li);
-            });
-            container.appendChild(ul);
-        });
-    </script>
-</body>
+   </main>
+   <footer>
+   </footer>
+  </div>
+ </body>
 </html>

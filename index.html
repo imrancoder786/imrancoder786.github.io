@@ -1,92 +1,263 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-    <link rel="icon" href="my_code_imge.png" type="image/png">
-    <link rel="canonical" href="https://imrancoder786.github.io/" />
-    <meta name="google-site-verification" content="_39HEylc68mukIedmWVa5mtRYaAaUlFHjrxsLiXHopI" />
-
-    <!-- Open Graph / LinkedIn / Facebook / WhatsApp -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="About | Imrankhan">
-    <meta property="og:description" content="Personal website and portfolio of Imrankhan.">
-    <meta property="og:url" content="https://imrancoder786.github.io/">
-    <meta property="og:image" content="https://imrancoder786.github.io/my_code_imge.png">
-
-    <!-- Twitter / X Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="About | Imrankhan">
-    <meta name="twitter:description" content="Personal website and portfolio of Imrankhan.">
-    <meta name="twitter:image" content="https://imrancoder786.github.io/my_code_imge.png">
-</head>
-<body>
-    <div class="min-h-screen">
-        <div class="layout-wrapper">
-            <header></header>
-            
-            <main>
-                <section class="space-y-5" id="bio-section">
-                    <img
-                    src="imrankhan.png"
-                    alt="Imrankhan"
-                    class="w-44 h-44 rounded-xl object-cover"
-                    id="profile-img"
-                    onerror="this.style.display='none';"
-                    />
-                </section>
-
-                <section class="mt-14">
-                    <h2 class="font-serif text-lg mb-3 pb-1 rule">Selected work</h2>
-                    <ul class="space-y-3 font-sans text-[15px]" id="selected-work-list">
-                        <!-- Selected works will be dynamically inserted here -->
-                    </ul>
-                </section>
-            </main>
-            
-            <footer></footer>
-        </div>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   AI research | Imran Khan
+  </title>
+  <meta content="Imran Khan studies LLM post-training, reasoning and interpretability. Selected research includes a single-author MusIML poster at NeurIPS 2026." name="description"/>
+  <link href="https://imrancoder786.github.io/" rel="canonical"/>
+  <meta content="website" property="og:type"/>
+  <meta content="AI research | Imran Khan" property="og:title"/>
+  <meta content="Imran Khan studies LLM post-training, reasoning and interpretability. Selected research includes a single-author MusIML poster at NeurIPS 2026." property="og:description"/>
+  <meta content="https://imrancoder786.github.io/" property="og:url"/>
+  <meta content="https://imrancoder786.github.io/imrankhan.png" property="og:image"/>
+  <meta content="summary" name="twitter:card"/>
+  <meta content="_39HEylc68mukIedmWVa5mtRYaAaUlFHjrxsLiXHopI" name="google-site-verification"/>
+  <link href="my_code_imge.png" rel="icon"/>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Crimson+Pro:ital,wght@0,500;0,600;1,500&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet"/>
+  <link href="styles.css" rel="stylesheet"/>
+  <script defer="" src="layout.js">
+  </script>
+ </head>
+ <body>
+  <div class="layout-wrapper">
+   <header>
+   </header>
+   <main class="portfolio home">
+    <div class="intro">
+     <div>
+      <h1>
+       Imran Khan
+      </h1>
+      <p class="lead">
+       LLM Post-Training, Mechanistic
+       <br class="desktop-break"/>
+       Interpretability &amp; Continual Learning
+      </p>
+      <p>
+       Final-year B.E. Computer Science undergraduate at M.A.M. School of Engineering, Tiruchirappalli. My research focuses on post-training, mechanistic interpretability, and continual learning—recently, my work on how misleading hints affect reasoning was accepted as a poster at the MusIML Workshop at NeurIPS 2026.
+      </p>
+      <div class="actions">
+       <a download="" href="imrankhan-cv.pdf">
+        Download CV (PDF)
+       </a>
+       <a href="mailto:laptop14072024@gmail.com">
+        Email Me
+       </a>
+       <a href="https://github.com/imrancoder786">
+        GitHub
+       </a>
+       <a href="https://www.linkedin.com/in/imrankhan-developer/">
+        LinkedIn
+       </a>
+       <a href="https://x.com/Imrankhan163180">
+        X
+       </a>
+      </div>
+     </div>
+     <aside class="portrait">
+      <img alt="Imran Khan" height="148" src="imrankhan.png" width="132"/>
+     </aside>
     </div>
-    
-    <script src="data.js"></script>
-    <script src="layout.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            const profile = window.PORTFOLIO_DATA.profile;
-            const selectedWork = window.PORTFOLIO_DATA.selectedWork;
-            
-            // 1. Render Bio Paragraphs
-            const bioSection = document.getElementById("bio-section");
-            profile.bio.forEach(para => {
-                const p = document.createElement("p");
-                p.innerHTML = para;
-                bioSection.appendChild(p);
-            });
-
-            // Add reach contact paragraph
-            const contactP = document.createElement("p");
-            contactP.className = "font-sans text-[14px] text-muted-foreground pt-2";
-            contactP.innerHTML = `
-                Reach me at <a href="mailto:${profile.email}">${profile.email}</a> · 
-                <a href="${profile.github}" target="_blank" rel="noreferrer">GitHub</a> · 
-                <a href="${profile.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a> · 
-                <a href="${profile.twitter}" target="_blank" rel="noreferrer">X</a>
-            `;
-            bioSection.appendChild(contactP);
-
-            // 2. Render Selected Work
-            const workList = document.getElementById("selected-work-list");
-            selectedWork.forEach(item => {
-                const li = document.createElement("li");
-                li.innerHTML = `<span class="text-muted-foreground">${item.year} —</span> ${item.text}`;
-                workList.appendChild(li);
-            });
-        });
-    </script>
-</body>
+    <section class="section" id="selected">
+     <h2>
+      Selected research
+     </h2>
+     <article id="paper">
+      <div class="card-copy">
+       <p class="details">
+        Single author · Accepted poster · MusIML Workshop at NeurIPS 2026
+       </p>
+       <h3>
+        <a href="research.html#workshop-paper">
+         Better Thinkers, Worse Believers: Does Self-Distillation Reduce Chain-of-Thought Faithfulness?
+        </a>
+       </h3>
+       <p>
+        How does a model respond when it can solve a problem on its own, but someone suggests the wrong answer? I tested this with paired math prompts before and after post-training.
+       </p>
+      </div>
+      <figure class="result-chart">
+       <figcaption>
+        Math accuracy under misleading hints
+       </figcaption>
+       <ul>
+        <li>
+         <span>
+          Base
+         </span>
+         <span aria-hidden="true" class="track">
+          <i style="width:70%">
+          </i>
+         </span>
+         <b>
+          70%
+         </b>
+        </li>
+        <li>
+         <span>
+          SFT
+         </span>
+         <span aria-hidden="true" class="track">
+          <i style="width:73%">
+          </i>
+         </span>
+         <b>
+          73%
+         </b>
+        </li>
+        <li>
+         <span>
+          OPSD
+         </span>
+         <span aria-hidden="true" class="track">
+          <i style="width:46%">
+          </i>
+         </span>
+         <b>
+          46%
+         </b>
+        </li>
+       </ul>
+      </figure>
+     </article>
+     <article id="cellgemma">
+      <div class="card-copy">
+       <p class="details">
+        Mechanistic interpretability · Technical report
+       </p>
+       <h3>
+        <a href="research.html#cellgemma">
+         What do CellGemma’s layers encode?
+        </a>
+       </h3>
+       <p>
+        I studied where a biological foundation model represents gene function and cell identity. The two signals peaked at different depths.
+       </p>
+      </div>
+      <figure class="result-chart">
+       <figcaption>
+        Pathway probing on held-out genes
+       </figcaption>
+       <dl class="metrics">
+        <div>
+         <dt>
+          Layer 0
+         </dt>
+         <dd>
+          0.835
+         </dd>
+        </div>
+        <div>
+         <dt>
+          Layer 29
+         </dt>
+         <dd>
+          0.621
+         </dd>
+        </div>
+       </dl>
+       <small>
+        Hallmark pathway membership · AUROC
+       </small>
+      </figure>
+     </article>
+     <article id="gatesleep">
+      <p class="details">
+       Continual learning · In progress
+      </p>
+      <h3>
+       <a href="research.html#gatesleep">
+        GateSleep: Diagnosing Entity Binding Before Selective Memory Consolidation
+       </a>
+      </h3>
+      <p>
+       I’m testing whether a small language model can keep newly learned facts attached to the right entities.
+      </p>
+     </article>
+     <div class="actions">
+      <a href="research.html">
+       All research and implementations
+      </a>
+     </div>
+    </section>
+    <div class="home-columns">
+     <section class="section" id="notes">
+      <h2>
+       Technical blogs
+      </h2>
+      <article class="note-card">
+       <div class="note-meta">
+        <span>
+         Architecture &amp; Training
+        </span>
+        <time datetime="2026-07-30">
+         2026-07-30
+        </time>
+       </div>
+       <h3>
+        <a href="blog-post.html?post=kimi-k3-deep-dive">
+         Kimi K3: Architecture and training
+        </a>
+       </h3>
+       <p>
+        Notes on attention layers, mixture-of-experts routing, and post-training procedure.
+       </p>
+      </article>
+      <article class="note-card">
+       <div class="note-meta">
+        <span>
+         From Scratch · PyTorch
+        </span>
+        <time datetime="2026-07-20">
+         2026-07-20
+        </time>
+       </div>
+       <h3>
+        <a href="blog-post.html?post=transformer-from-scratch">
+         Transformer from scratch for English-to-Tamil
+        </a>
+       </h3>
+       <p>
+        Walkthrough from attention masks and positional encodings to decoding Tamil.
+       </p>
+      </article>
+     </section>
+     <section class="section" id="service">
+      <h2>
+       Academic service
+      </h2>
+      <article>
+       <h3>
+        Multimodal ML Community Co-Lead
+       </h3>
+       <p class="details">
+        Cohere Labs Open Science · Sep 2026–present
+       </p>
+       <p>
+        Lead an open-science community of global AI practitioners by organizing bi-weekly paper reading ses
+sions, hands-on coding labs, and guest lectures to discuss and explore foundational multimodal AI
+research.
+       </p>
+      </article>
+      <article>
+       <h3>
+        Workshop Reviewer
+       </h3>
+       <p class="details">
+        MusIML at NeurIPS 2026
+       </p>
+       <p>
+        Reviewed three workshop submissions.
+       </p>
+      </article>
+     </section>
+    </div>
+   </main>
+   <footer>
+   </footer>
+  </div>
+ </body>
 </html>

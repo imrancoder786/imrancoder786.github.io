@@ -1,0 +1,396 @@
+[1207/210004.939:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210005.022:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210005.410:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210005.716:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210027.248:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210027.322:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210027.347:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210027.377:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210027.398:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/210032.257:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210032.335:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210044.981:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210045.043:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210045.064:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210045.096:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210045.123:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/210045.396:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210045.476:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210045.500:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210045.537:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210045.555:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/210045.799:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210045.885:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210045.941:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210045.980:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210046.006:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/210046.334:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210046.408:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210046.431:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210046.469:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210046.495:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/210046.758:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210046.841:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210046.866:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210046.903:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210046.923:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/210047.147:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210047.233:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210047.267:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210047.305:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210047.331:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/210047.645:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210047.722:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210047.745:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210047.776:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210047.794:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/210048.013:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210048.105:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[1207/210048.133:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/210048.174:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/210048.197:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/221456.366:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/221456.400:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/221456.428:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/221457.035:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/221457.063:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/221457.081:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/221457.486:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/221457.526:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/221457.547:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/221457.962:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/221457.997:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/221458.017:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/221458.395:ERROR:headless_command_handler.cc(265)] Failed to write file C:/workspace/portfolio-review.png: The system cannot find the path specified. (0x3)
+[1207/221458.682:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/221458.724:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/221458.748:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/221458.878:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221458.879:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/221459.138:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/221459.169:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/221459.191:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/222733.875:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/222733.913:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/222733.932:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/222734.757:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/222734.791:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/222734.810:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/222735.482:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/222735.516:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/222735.536:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/222736.155:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/222736.182:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/222736.198:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223418.645:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223418.691:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223418.728:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223419.295:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223419.346:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223419.373:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223420.093:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223420.130:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223420.153:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223420.581:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223420.611:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223420.628:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223421.172:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223421.203:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223421.219:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223421.594:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223421.627:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223421.645:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223422.125:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223422.161:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223422.178:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223422.549:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223422.588:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223422.606:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223423.052:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223423.085:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223423.104:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223423.979:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223424.020:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223424.042:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223424.885:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223424.922:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223424.943:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223425.892:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223425.921:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223425.939:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223426.791:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223426.823:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223426.842:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223427.663:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223427.698:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223427.717:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223428.646:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223428.686:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223428.705:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.191:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223429.521:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223429.564:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223429.588:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223430.502:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223430.536:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223430.558:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223431.640:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223431.676:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223431.697:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223432.555:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223432.587:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223432.605:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223432.979:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223433.010:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223433.026:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223433.581:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223433.619:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223433.642:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223434.060:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223434.102:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223434.122:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223434.595:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223434.633:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223434.654:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223435.041:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223435.075:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223435.094:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223435.531:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223435.562:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223435.579:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223435.892:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223435.923:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223435.939:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223436.353:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223436.392:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223436.411:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223437.228:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223437.260:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223437.280:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223437.980:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223438.015:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223438.037:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223439.285:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223439.330:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223439.353:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223440.208:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223440.242:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223440.259:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223441.135:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223441.176:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223441.198:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223442.074:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223442.116:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223442.138:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223442.907:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223442.940:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223442.956:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223443.711:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223443.759:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223443.786:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223445.032:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223445.078:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223445.110:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223537.793:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223537.820:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223537.834:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223538.474:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223538.501:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223538.518:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223538.999:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223538.999:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223538.999:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223538.999:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223538.999:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.000:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223539.253:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223539.292:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223539.315:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223540.069:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223540.102:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223540.120:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223540.815:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223540.840:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223540.858:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223541.304:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.304:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.304:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.304:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.304:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.304:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.305:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223541.685:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223541.725:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223541.744:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223542.223:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.224:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223542.445:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223542.472:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223542.489:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223542.896:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223542.926:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223542.940:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223543.472:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223543.502:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223543.522:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223543.866:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223543.895:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223543.912:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223544.364:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223544.391:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223544.407:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223544.545:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223544.545:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223544.545:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223544.545:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223544.545:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223544.545:ERROR:shared_image_manager.cc(509)] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1207/223544.753:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223544.788:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223544.809:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223545.298:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223545.339:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223545.362:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223546.111:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223546.140:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223546.157:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223546.916:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223546.956:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223546.981:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223547.695:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223547.726:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223547.744:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223548.306:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223548.334:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223548.349:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223549.258:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223549.287:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223549.308:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223550.008:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223550.043:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223550.058:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223550.416:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223550.446:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223550.463:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223550.913:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223550.948:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223550.973:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223551.306:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223551.336:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223551.352:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223551.759:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223551.788:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223551.804:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223552.110:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223552.138:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223552.154:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223610.760:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223610.787:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223610.804:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223611.388:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223611.415:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223611.429:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223612.007:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223612.034:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223612.049:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223612.539:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223612.570:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223612.585:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1207/223615.438:ERROR:angle_platform_impl.cc(49)] vulkan_icd.cpp:154 (angle::vk::ScopedVkLoaderEnvironment::ScopedVkLoaderEnvironment): Error setting CWD for Vulkan layers init.
+[1207/223615.465:WARNING:angle_platform_impl.cc(54)] vulkan_icd.cpp:384 (angle::vk::ChoosePhysicalDevice): Preferred device ICD not found. Using default physicalDevice instead.
+[1207/223615.481:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
