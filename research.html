@@ -66,17 +66,24 @@
      </h2>
      <article id="cellgemma">
       <p class="details">
-       Technical report · With the Qualia Autonomous Research System · December 2026
+       Technical Report · December 2026
       </p>
       <h3>
        From Language to Life: Mechanistic Interpretability of CellGemma
       </h3>
-      <p>
-       Can a probe identify a gene’s pathway when that gene was held out of probe training? Across 4,160 genes, Hallmark pathway probes reached 0.835 AUROC at layer 0 and 0.621 at layer 29. Cell-type classification instead peaked at layer 29 (0.939 macro F1). These results come from a single-donor blood-cell dataset. Separate ablations measured how removing components changed model predictions.
-      </p>
+      <div class="implementation-overview">
+       <div>
+        <p>
+         Investigated how CellGemma-E4B internally represents biological information through layer-wise probing, representation analysis, and causal ablation. Across 4,160 genes, early layers exhibited stronger gene-function representations (0.835 AUROC), while deeper layers captured cell identity (0.939 Macro F1). Causal experiments revealed 18.7× greater output sensitivity to full-attention layer ablation than sliding-window layer ablation, providing preliminary insights into the representational specialization and computational organization of biological foundation models.
+        </p>
+       </div>
+       <figure class="project-illustration">
+        <img alt="Animated illustration of the CellGemma mechanistic interpretability study" decoding="async" height="450" loading="lazy" src="assets/projects/cellgemma-interpretability.gif" width="800"/>
+       </figure>
+      </div>
       <div class="actions">
        <a href="https://github.com/imrancoder786/cellgemma-mechanistic-interpretability">
-        Code and report
+        Code and Report
        </a>
       </div>
      </article>
@@ -188,8 +195,7 @@
         <p>
          I trained an EDSR network on HSC and HST telescope images. On the evaluation patches, it improved PSNR from 23.58 to 35.65 dB and SSIM from 0.3724 to 0.8853 over bicubic upsampling.
         </p>
-       
-      </div>
+       </div>
        <figure class="project-illustration" style="aspect-ratio: 16 / 10; background-color: #000; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
         <img alt="Animated demonstration for super-resolution on telescope imagery" decoding="async" loading="lazy" src="assets/projects/telescope-super-resolution.gif" style="width: 100%; height: 100%; object-fit: contain; display: block;"/>
        </figure>
@@ -210,13 +216,7 @@
          Physics-Driven Thermal Super-Resolution &amp; Colorization
         </h3>
         <p>
-         I prototyped a physics-constrained dual-head U-Net GAN for thermal super-resolution and synthetic RGB generation from low-resolution thermal infrared imagery. A consistency loss uses 2× average pooling to constrain the generated thermal outputs.
-        </p>
-        <p>
-         In an initial evaluation across 10 scenes (160 patches), the prototype achieved 30.34 dB super-resolution PSNR and 0.9398 SSIM, with a measured inference latency of 208 ms per patch.
-        </p>
-        <p>
-         I also explored spatial attention, PatchGAN, R1 regularization, spectral normalization, and geospatial preprocessing with Rasterio/GDAL.
+         Low-resolution, grayscale thermal infrared (TIR) satellite imagery is difficult to interpret, yet standard AI enhancers often hallucinate fake thermal details. To solve this, I designed PhyDHAS-GAN, a single-stage, dual-head U-Net GAN that simultaneously sharpens 200m thermal imagery to 100m resolution and generates realistic synthetic RGB terrain views in one pass. To keep the outputs scientifically reliable, I introduced a physics-based consistency loss using 2× average pooling, which forces the sharpened image to match the original thermal measurements when downsampled and reduces hallucinated structures. Evaluated across 10 satellite scenes (160 patches), the prototype achieved 30.34 dB PSNR and 0.9398 SSIM for thermal super-resolution at an inference latency of 208 ms per patch.
         </p>
        </div>
        <figure class="project-illustration">
