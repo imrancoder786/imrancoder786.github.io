@@ -87,9 +87,16 @@
       <h3>
        Reducing repetition with final-token preference optimization
       </h3>
-      <p>
-       I evaluated LFM2.5-1.2B-Base on 4,996 prompts, detected 476 repetition-loop triggers and extracted token-level preference pairs. After one epoch of LoRA tuning, the observed loop rate fell from 9.53% to 8.00%, a 1.53 percentage-point reduction.
-      </p>
+      <div class="implementation-overview">
+       <div>
+        <p>
+         I evaluated LFM2.5-1.2B-Base on 4,996 prompts, detected 476 repetition-loop triggers and extracted token-level preference pairs. After one epoch of LoRA tuning, the observed loop rate fell from 9.53% to 8.00%, a 1.53 percentage-point reduction.
+        </p>
+       </div>
+       <figure class="project-illustration">
+        <img alt="Animated illustration for the AntiDoom repetition-mitigation reproduction" decoding="async" height="675" loading="lazy" src="assets/projects/doom-loop.gif" width="1200"/>
+       </figure>
+      </div>
       <div class="actions">
        <a href="https://github.com/imrancoder786/Anti_doom_loop">
         Reproduction code
@@ -124,9 +131,16 @@
       <h3>
        English-to-Tamil Transformer from scratch
       </h3>
-      <p>
-       I implemented the encoder, decoder, attention masks and positional encodings, then trained the model on 200,000 sentence pairs using two T4 GPUs. The interactive map shows which source tokens the decoder attends to as it translates.
-      </p>
+      <div class="implementation-overview">
+       <div>
+        <p>
+         I implemented the encoder, decoder, attention masks and positional encodings, then trained the model on 200,000 sentence pairs using two T4 GPUs. The interactive map shows which source tokens the decoder attends to as it translates.
+        </p>
+       </div>
+       <figure class="project-illustration">
+        <img alt="Animated English-to-Tamil Transformer attention demonstration" decoding="async" height="450" loading="lazy" src="assets/projects/english-tamil-transformer.gif" width="800"/>
+       </figure>
+      </div>
       <div class="actions">
        <a href="https://github.com/imrancoder786/ML_FROM_SCRATCH/tree/main/Transformer_from_scratch">
         Code
@@ -139,6 +153,29 @@
        </a>
       </div>
      </article>
+     <article id="tony-stark">
+      <p class="details">
+       PyTorch · Qwen2.5 · PEFT · LoRA / QLoRA
+      </p>
+      <h3>
+       Tony Stark Persona LLM Fine-Tuning
+      </h3>
+      <div class="implementation-overview">
+       <div>
+        <p>
+         I fine-tuned Qwen2.5-3B-Instruct on 1,704 MCU dialogue pairs to explore character persona adaptation with FP16 LoRA and 4-bit NF4 QLoRA. I implemented response-only loss masking across chat templates and applied LoRA to the model’s major linear projections, training 59.8 million parameters (1.90% of the base model) on an NVIDIA T4.
+        </p>
+       </div>
+       <figure class="project-illustration">
+        <img alt="Animated demonstration for the Tony Stark persona fine-tuning project" decoding="async" height="420" loading="lazy" src="assets/projects/tony-stark-persona.gif" width="720"/>
+       </figure>
+      </div>
+      <div class="actions">
+       <a href="https://github.com/imrancoder786/tony_fintune">
+        Code
+       </a>
+      </div>
+     </article>
      <article id="telescope">
       <p class="details">
        Computer vision · EDSR
@@ -146,12 +183,52 @@
       <h3>
        Super-resolution on telescope imagery
       </h3>
-      <p>
-       I trained an EDSR network on HSC and HST telescope images. On the evaluation patches, it improved PSNR from 23.58 to 35.65 dB and SSIM from 0.3724 to 0.8853 over bicubic upsampling.
-      </p>
+      <div class="implementation-overview">
+       <div>
+        <p>
+         I trained an EDSR network on HSC and HST telescope images. On the evaluation patches, it improved PSNR from 23.58 to 35.65 dB and SSIM from 0.3724 to 0.8853 over bicubic upsampling.
+        </p>
+       
+      </div>
+       <figure class="project-illustration" style="aspect-ratio: 16 / 10; background-color: #000; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+        <img alt="Animated demonstration for super-resolution on telescope imagery" decoding="async" loading="lazy" src="assets/projects/telescope-super-resolution.gif" style="width: 100%; height: 100%; object-fit: contain; display: block;"/>
+       </figure>
+      </div>
       <div class="actions">
        <a href="https://github.com/imrancoder786/DeepLense__test/tree/main/project_task/task_2">
         Code
+       </a>
+      </div>
+     </article>
+     <article id="thermal-super-resolution">
+      <p class="details">
+       Hackathon experiment · Bharatiya Antariksh Hackathon 2026
+      </p>
+      <div class="implementation-overview">
+       <div>
+        <h3>
+         Physics-Driven Thermal Super-Resolution &amp; Colorization
+        </h3>
+        <p>
+         I prototyped a physics-constrained dual-head U-Net GAN for thermal super-resolution and synthetic RGB generation from low-resolution thermal infrared imagery. A consistency loss uses 2× average pooling to constrain the generated thermal outputs.
+        </p>
+        <p>
+         In an initial evaluation across 10 scenes (160 patches), the prototype achieved 30.34 dB super-resolution PSNR and 0.9398 SSIM, with a measured inference latency of 208 ms per patch.
+        </p>
+        <p>
+         I also explored spatial attention, PatchGAN, R1 regularization, spectral normalization, and geospatial preprocessing with Rasterio/GDAL.
+        </p>
+       </div>
+       <figure class="project-illustration">
+        <img alt="Illustration of a satellite observing Earth, transitioning from coarse imagery to a detailed landscape" decoding="async" height="1530" loading="lazy" src="assets/projects/thermal-super-resolution.png" width="2720"/>
+        <figcaption>
+         Project illustration
+        </figcaption>
+       </figure>
+      </div>
+      <div class="actions">
+       <a href="https://www.kaggle.com/code/secondimran/fork-bas-isro-4-phy-loss-solve-black-fix-fal">
+        Kaggle experiment notebook
        </a>
       </div>
      </article>

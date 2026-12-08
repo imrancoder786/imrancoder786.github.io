@@ -620,3 +620,13 @@ body { font: 1rem/1.55 var(--font-sans); }
   .home #selected article, .research article, .writing-list article { padding: 1rem; }
   .site-footer span { flex-basis: 100%; }
 }
+
+.implementation-overview { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.project-illustration { margin: 0; }
+.project-illustration img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.project-illustration figcaption { margin-top: .4rem; font-size: .75rem; color: var(--muted-foreground); }
+@media (max-width: 680px) {
+  .implementation-overview { grid-template-columns: 1fr; }
+}
+.cellgemma-thumbnail { margin: 0; min-width: 0; }
+.cellgemma-thumbnail img { display: block; width: 100%; height: auto; border-radius: 4px; }
